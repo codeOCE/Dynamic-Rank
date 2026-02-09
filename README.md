@@ -11,7 +11,7 @@ Dynamic-Rank is a **free, public service** that automatically detects what game 
 - 🤖 **Bot Agnostic** - Works with Nightbot, StreamElements, and other chat bots
 - 🌐 **Multi-Game Support** - Supports 9 competitive games
 - ⚡ **Zero Setup** - No hosting, no installation, just add commands to your chat
-- 🆓 **Completely Free** - Hosted on Cloudflare Workers
+- 🆓 **Completely Free** - Donations always welcome
 
 ## 🚀 Quick Start (2 Minutes)
 
